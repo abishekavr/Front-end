@@ -1,0 +1,269 @@
+
+header{
+    margin: 0px;
+    position: sticky;
+    top: 0px;
+    
+}
+
+main{
+   
+    background-color:beige;
+}
+
+.logo{
+    width: 110px;
+    border: 2px solid black;
+    border-right: 6px solid black;
+    
+    
+}
+.Math{
+    background-color:lemonchiffon;
+   
+}
+
+.nav{ 
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    border: 5px solid black;
+    
+}
+
+.nav h1{
+
+    text-align: center;
+    text-decoration: underline;
+    text-transform: capitalize;
+    font-family: 'Courier New', Courier, monospace;
+   font-size: 35px;
+}
+
+.nav button{
+    background-color: aquamarine;
+    margin: 5px;
+    padding: 8px;
+    border: 3px solid black;
+    border-radius: 8px;
+    margin-right: 15px;
+    
+}
+
+.nav button:hover{
+
+    background-color: rgb(86, 211, 170);
+    cursor: grab;
+    }
+
+.container{ 
+    display: flex;
+    justify-content: space-around;
+    /* background-color:blanchedalmond; */
+ 
+
+}
+
+.Abt{
+
+    width: 400px;
+    border: 3px solid black;
+    margin-top: 7px;
+    margin-bottom: 7px;
+
+}
+
+.container .us{
+
+ color:black;
+ text-decoration: underline dashed;
+ font-size: 30px;
+ margin-left: 50px;
+ margin-top: 10px;
+ white-space: nowrap;  
+ text-align:center;
+ letter-spacing: 2px
+ 
+ 
+}
+
+.container .sub{
+    margin-top: 70px;
+    margin-right: 30px;
+
+   
+}
+
+.container .des{
+   
+    text-align: justify;
+    font-size: 20px;
+    margin-right: 20px;
+   
+   
+}
+
+.Contain-1{
+   
+    border: 5px solid black;
+    background-color: bisque    ;
+    display: flex;
+    gap: 10px;
+    margin-top: 5px;
+
+    align-items: center;
+    justify-content: space-between
+    
+    
+
+}
+
+.Contain-1 .size{
+    /* background-color: aqua; */
+    padding: 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+   
+   
+
+
+    /* height: 200px; */
+}
+
+.Contain-1 .size img{
+    border: 5px solid black;
+    width: 200px;
+    height: 200px;
+    
+    
+}
+
+.Contain-1 .size .font{
+    border: 4px solid black;
+    border-radius: 5px;
+    padding: 5px;
+    width: 350px;
+    height: 80px;
+    text-align:center;
+  background-color: aqua;
+   
+
+}
+
+.Category{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   
+    text-transform: capitalize;
+    text-decoration: underline;
+    font-size: 30px
+    
+
+}
+
+.C-3{
+    margin-top: 10px;
+    border: 5px solid black;
+    padding: 5px;
+    background-color:bisque;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.C-3 .Final{
+
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+}
+
+.C-3 .Final img{
+    border: 3px solid black;
+    width: 200px;
+    height: 200px;
+}
+
+.C-3 .Final p{
+    border: 3px solid black;
+    border-radius: 5px;
+    width: 350px;
+    height: 50px;
+    padding: 5px;
+    text-align: center;
+    background-color: aquamarine
+}
+
+footer{
+
+    background-color: antiquewhite;
+    text-align: center;
+    margin-top: 5px;
+    border: 1px solid black;
+    padding: 10px ;
+}
+
+@media screen and (max-width:768px) {
+    .Contain-1{
+        height: 1050px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .container{
+    
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+       
+    }
+
+    .Abt{
+        width: 700px;
+    }
+
+    .container .us{
+        margin-top: 40px;
+        margin-right: 580px;
+        font-size: 40px;
+        text-align:left;
+    }
+    .container .sub{
+
+        margin: 0px;
+        padding-bottom: 5px;
+    }
+
+    .container .sub .des{
+        font-size: 30px;
+        text-align: center;
+    }
+
+    .C-3{
+        display: flex;
+        flex-direction: column;
+    }
+
+   .C-3 .Final img{
+    height: 400px;
+    width:350px
+    
+   }
+
+   .C-3 .Final p{
+    padding: 4px;
+    height: 80px;
+    width: 500px;
+    font-size: 22px;
+    align-items: center;
+   }
+
+   
+    
+}
+
+
+
